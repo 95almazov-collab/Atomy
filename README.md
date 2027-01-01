@@ -10,6 +10,16 @@ A fictional Minecraft Forge 1.20.1 mod about a nuclear-apocalypse world.
 - English and Russian localization.
 - Dedicated ATOMY creative tab.
 
+## Industrial crafting
+- Smelt coal into graphite in a furnace.
+- Blast iron ingots into steel in a blast furnace.
+- Combine copper ingots and redstone to craft copper wire.
+- Craft uranium dust from a uranium ingot.
+- Craft nuclear fuel from uranium dust, graphite, steel and copper wire.
+- Craft reactor casing from steel and graphite.
+
+The reactor casing is currently a building block; a working reactor and energy network are planned for a later stage.
+
 ## Setup
 - Minecraft 1.20.1
 - Minecraft Forge 47.2.0
