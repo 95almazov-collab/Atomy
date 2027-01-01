@@ -1,5 +1,6 @@
 package com.atomy;
 
+import com.atomy.registry.AtomyBlocks;
 import com.atomy.registry.AtomyItems;
 import com.atomy.registry.AtomyTabs;
 import net.minecraftforge.fml.common.Mod;
@@ -12,6 +13,7 @@ public class Atomy {
 
     public Atomy() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+        AtomyBlocks.BLOCKS.register(bus);
         AtomyItems.ITEMS.register(bus);
         AtomyTabs.TABS.register(bus);
     }
