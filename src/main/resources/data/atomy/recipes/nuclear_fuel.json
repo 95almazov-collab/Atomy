@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" G ","SUS"," W "],"key":{"G":{"item":"atomy:graphite"},"S":{"item":"atomy:steel_ingot"},"U":{"item":"atomy:uranium_dust"},"W":{"item":"atomy:copper_wire"}},"result":{"item":"atomy:nuclear_fuel"}}
