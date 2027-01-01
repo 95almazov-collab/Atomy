@@ -19,6 +19,12 @@ public class AtomyTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(AtomyItems.URANIUM_INGOT.get());
                         output.accept(AtomyItems.DEPLETED_URANIUM.get());
+                        output.accept(AtomyItems.STEEL_INGOT.get());
+                        output.accept(AtomyItems.GRAPHITE.get());
+                        output.accept(AtomyItems.COPPER_WIRE.get());
+                        output.accept(AtomyItems.URANIUM_DUST.get());
+                        output.accept(AtomyItems.NUCLEAR_FUEL.get());
+                        output.accept(AtomyBlocks.REACTOR_CASING_ITEM.get());
                         output.accept(AtomyItems.ATOM_BOMB.get());
                         output.accept(AtomyItems.HYDROGEN_BOMB.get());
                         output.accept(AtomyItems.TSAR_BOMB.get());
