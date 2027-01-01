@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "atomy:steel_ingot"
+    },
+    "G": {
+      "item": "atomy:graphite"
+    }
+  },
+  "result": {
+    "item": "atomy:reactor_casing",
+    "count": 1
+  }
+}
