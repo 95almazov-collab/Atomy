@@ -1,24 +1,23 @@
 # ATOMY: Nuclear Apocalypse
 
-A fictional Minecraft Forge 1.20.1 mod about a nuclear-apocalypse world.
+An original industrial nuclear-tech Minecraft Forge 1.20.1 mod, taking inspiration from the scale and progression of classic tech mods.
 
-## Current prototype
-- Uranium, depleted uranium, steel, graphite, copper wire and uranium dust materials.
-- Fictional nuclear fuel item and reactor casing block.
-- Atomic Bomb, Hydrogen Bomb and Tsar Bomb items with Minecraft-only effects.
-- Use a charge while aiming at a block to create an in-game explosion.
-- English and Russian localization.
-- Dedicated ATOMY creative tab.
+## Current content
+- Uranium ore, raw uranium, uranium dust, enriched uranium and depleted uranium.
+- Steel, steel plates, graphite, copper wire, advanced circuits and electric motors.
+- Reactor casing, ore crusher, metal press, centrifuge and fuel assembler.
+- Atomic Bomb, Hydrogen Bomb and Tsar Bomb as fictional Minecraft items.
+- English and Russian localization and a dedicated creative tab.
 
-## Industrial crafting
-- Smelt coal into graphite in a furnace.
-- Blast iron ingots into steel in a blast furnace.
-- Combine copper ingots and redstone to craft copper wire.
-- Craft uranium dust from a uranium ingot.
-- Craft nuclear fuel from uranium dust, graphite, steel and copper wire.
-- Craft reactor casing from steel and graphite.
+## Industrial production line
+1. Mine uranium ore to obtain raw uranium.
+2. Use the Ore Crusher: right-click it while holding raw uranium to produce 2 uranium dust.
+3. Use the Metal Press: right-click it while holding a steel ingot to produce 2 steel plates.
+4. Use the Centrifuge: right-click it while holding uranium dust to produce enriched uranium.
+5. Use the Fuel Assembler: right-click it while holding enriched uranium to produce a fuel rod.
+6. Craft advanced circuits and electric motors from industrial components.
 
-The reactor casing is currently a building block; a working reactor and energy network are planned for a later stage.
+The first machine tier is interactive and processes items directly from the player's hand. It is a starter implementation, not yet a full inventory/GUI and energy network. Reactor simulation, power cables, machine GUI, multiblock structures, radiation gameplay and advanced processing chains are planned as future systems.
 
 ## Setup
 - Minecraft 1.20.1
@@ -27,4 +26,4 @@ The reactor casing is currently a building block; a working reactor and energy n
 
 Run a development client with `gradlew runClient`; build with `gradlew build`.
 
-This is an original prototype inspired by broad industrial-tech gameplay ideas. It does not include third-party code, models or textures. Models currently use vanilla placeholder textures.
+ATOMY uses original code and vanilla placeholder textures. It is inspired by broad industrial-tech gameplay ideas, without copying HBM code or assets. All nuclear effects are fictional Minecraft gameplay.
