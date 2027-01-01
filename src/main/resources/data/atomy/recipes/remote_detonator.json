@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["ICI"," R "],"key":{"I":{"item":"minecraft:iron_ingot"},"C":{"item":"atomy:copper_wire"},"R":{"item":"minecraft:redstone"}},"result":{"item":"atomy:remote_detonator"}}
