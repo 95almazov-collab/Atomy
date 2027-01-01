@@ -24,7 +24,18 @@ public class AtomyTabs {
                         output.accept(AtomyItems.COPPER_WIRE.get());
                         output.accept(AtomyItems.URANIUM_DUST.get());
                         output.accept(AtomyItems.NUCLEAR_FUEL.get());
+                        output.accept(AtomyItems.RAW_URANIUM.get());
+                        output.accept(AtomyItems.STEEL_PLATE.get());
+                        output.accept(AtomyItems.ENRICHED_URANIUM.get());
+                        output.accept(AtomyItems.FUEL_ROD.get());
+                        output.accept(AtomyItems.ADVANCED_CIRCUIT.get());
+                        output.accept(AtomyItems.ELECTRIC_MOTOR.get());
                         output.accept(AtomyBlocks.REACTOR_CASING_ITEM.get());
+                        output.accept(AtomyBlocks.URANIUM_ORE_ITEM.get());
+                        output.accept(AtomyBlocks.ORE_CRUSHER_ITEM.get());
+                        output.accept(AtomyBlocks.METAL_PRESS_ITEM.get());
+                        output.accept(AtomyBlocks.CENTRIFUGE_ITEM.get());
+                        output.accept(AtomyBlocks.FUEL_ASSEMBLER_ITEM.get());
                         output.accept(AtomyItems.ATOM_BOMB.get());
                         output.accept(AtomyItems.HYDROGEN_BOMB.get());
                         output.accept(AtomyItems.TSAR_BOMB.get());
