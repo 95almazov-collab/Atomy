@@ -1,6 +1,13 @@
 {
+  "itemGroup.atomy": "ATOMY: Nuclear Apocalypse",
   "item.atomy.uranium_ingot": "Uranium Ingot",
   "item.atomy.depleted_uranium": "Depleted Uranium",
+  "item.atomy.steel_ingot": "Steel Ingot",
+  "item.atomy.graphite": "Graphite",
+  "item.atomy.copper_wire": "Copper Wire",
+  "item.atomy.uranium_dust": "Uranium Dust",
+  "item.atomy.nuclear_fuel": "Nuclear Fuel",
+  "block.atomy.reactor_casing": "Reactor Casing",
   "item.atomy.atom_bomb": "Atomic Bomb",
   "item.atomy.hydrogen_bomb": "Hydrogen Bomb",
   "item.atomy.tsar_bomb": "Tsar Bomb"
