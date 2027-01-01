@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "minecraft:coal"
+  },
+  "result": "atomy:graphite",
+  "experience": 0.2,
+  "cookingtime": 200
+}
