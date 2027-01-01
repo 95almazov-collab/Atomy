@@ -15,6 +15,17 @@ public class AtomyItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> DEPLETED_URANIUM = ITEMS.register("depleted_uranium",
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> STEEL_INGOT = ITEMS.register("steel_ingot",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> GRAPHITE = ITEMS.register("graphite",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> COPPER_WIRE = ITEMS.register("copper_wire",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> URANIUM_DUST = ITEMS.register("uranium_dust",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> NUCLEAR_FUEL = ITEMS.register("nuclear_fuel",
+            () -> new Item(new Item.Properties()));
+
     public static final RegistryObject<Item> ATOM_BOMB = ITEMS.register("atom_bomb",
             () -> new FictionalChargeItem(12.0F, new Item.Properties().stacksTo(1)));
     public static final RegistryObject<Item> HYDROGEN_BOMB = ITEMS.register("hydrogen_bomb",
