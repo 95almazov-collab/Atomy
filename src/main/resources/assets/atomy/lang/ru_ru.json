@@ -1,6 +1,13 @@
 {
+  "itemGroup.atomy": "ATOMY: Ядерный апокалипсис",
   "item.atomy.uranium_ingot": "Урановый слиток",
   "item.atomy.depleted_uranium": "Обеднённый уран",
+  "item.atomy.steel_ingot": "Стальной слиток",
+  "item.atomy.graphite": "Графит",
+  "item.atomy.copper_wire": "Медный провод",
+  "item.atomy.uranium_dust": "Урановая пыль",
+  "item.atomy.nuclear_fuel": "Ядерное топливо",
+  "block.atomy.reactor_casing": "Корпус реактора",
   "item.atomy.atom_bomb": "Атомная бомба",
   "item.atomy.hydrogen_bomb": "Водородная бомба",
   "item.atomy.tsar_bomb": "Царь-бомба"
