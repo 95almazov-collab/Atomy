@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["RCR","SES"," I "],"key":{"R":{"item":"minecraft:redstone"},"C":{"item":"atomy:advanced_circuit"},"S":{"item":"minecraft:iron_ingot"},"E":{"item":"minecraft:ender_pearl"},"I":{"item":"minecraft:iron_ingot"}},"result":{"item":"atomy:bomber_caller"}}

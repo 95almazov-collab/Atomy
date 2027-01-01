@@ -19,7 +19,7 @@ public class AtomyTabs {
    output.accept(AtomyBlocks.ORE_CRUSHER_ITEM.get());output.accept(AtomyBlocks.METAL_PRESS_ITEM.get());output.accept(AtomyBlocks.CENTRIFUGE_ITEM.get());
    output.accept(AtomyBlocks.FUEL_ASSEMBLER_ITEM.get());output.accept(AtomyItems.ATOM_BOMB.get());output.accept(AtomyItems.HYDROGEN_BOMB.get());
    output.accept(AtomyItems.TSAR_BOMB.get());output.accept(AtomyItems.REMOTE_DETONATOR.get());output.accept(AtomyItems.NUCLEAR_LAUNCHER.get());
-   output.accept(AtomyBlocks.NUCLEAR_CHARGE_ITEM.get());output.accept(AtomyBlocks.RADIOACTIVE_ASH_ITEM.get());
-   output.accept(AtomyBlocks.SCORCHED_SOIL_ITEM.get());output.accept(AtomyBlocks.TRINITITE_ITEM.get());
+   output.accept(AtomyItems.NUCLEAR_ROCKET.get());output.accept(AtomyItems.BOMBER_CALLER.get());output.accept(AtomyBlocks.NUCLEAR_CHARGE_ITEM.get());
+   output.accept(AtomyBlocks.RADIOACTIVE_ASH_ITEM.get());output.accept(AtomyBlocks.SCORCHED_SOIL_ITEM.get());output.accept(AtomyBlocks.TRINITITE_ITEM.get());
   }).build());
 }

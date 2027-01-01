@@ -1,8 +1,6 @@
 package com.atomy.registry;
 import com.atomy.Atomy;
-import com.atomy.item.FictionalChargeItem;
-import com.atomy.item.NuclearLauncherItem;
-import com.atomy.item.RemoteDetonatorItem;
+import com.atomy.item.*;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.registries.*;
 public class AtomyItems {
@@ -25,4 +23,6 @@ public class AtomyItems {
  public static final RegistryObject<Item> TSAR_BOMB=ITEMS.register("tsar_bomb",()->new FictionalChargeItem(3,new Item.Properties().stacksTo(1)));
  public static final RegistryObject<Item> REMOTE_DETONATOR=ITEMS.register("remote_detonator",()->new RemoteDetonatorItem(new Item.Properties().stacksTo(1)));
  public static final RegistryObject<Item> NUCLEAR_LAUNCHER=ITEMS.register("nuclear_launcher",()->new NuclearLauncherItem(new Item.Properties().stacksTo(1)));
+ public static final RegistryObject<Item> NUCLEAR_ROCKET=ITEMS.register("nuclear_rocket",()->new Item(new Item.Properties()));
+ public static final RegistryObject<Item> BOMBER_CALLER=ITEMS.register("bomber_caller",()->new BomberCallerItem(new Item.Properties().stacksTo(1)));
 }

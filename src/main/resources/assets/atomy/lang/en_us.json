@@ -5,9 +5,14 @@
  "item.atomy.raw_uranium":"Raw Uranium","item.atomy.steel_plate":"Steel Plate","item.atomy.enriched_uranium":"Enriched Uranium",
  "item.atomy.fuel_rod":"Fuel Rod","item.atomy.advanced_circuit":"Advanced Circuit","item.atomy.electric_motor":"Electric Motor",
  "item.atomy.atom_bomb":"Atomic Bomb","item.atomy.hydrogen_bomb":"Hydrogen Bomb","item.atomy.tsar_bomb":"Tsar Bomb",
- "item.atomy.remote_detonator":"Remote Detonator","item.atomy.nuclear_launcher":"Nuclear Launcher","item.atomy.nuclear_charge":"Nuclear Charge",
- "item.atomy.radioactive_ash":"Radioactive Ash","item.atomy.scorched_soil":"Scorched Soil","item.atomy.trinitite":"Trinitite",
+ "item.atomy.remote_detonator":"Remote Detonator","item.atomy.nuclear_launcher":"Nuclear Launcher","item.atomy.nuclear_rocket":"Nuclear Rocket",
+ "item.atomy.bomber_caller":"Bomber Caller","item.atomy.nuclear_charge":"Nuclear Charge","item.atomy.radioactive_ash":"Radioactive Ash",
+ "item.atomy.scorched_soil":"Scorched Soil","item.atomy.trinitite":"Trinitite",
  "block.atomy.reactor_casing":"Reactor Casing","block.atomy.uranium_ore":"Uranium Ore","block.atomy.ore_crusher":"Ore Crusher",
  "block.atomy.metal_press":"Metal Press","block.atomy.centrifuge":"Centrifuge","block.atomy.fuel_assembler":"Fuel Assembler",
- "block.atomy.nuclear_charge":"Nuclear Charge","block.atomy.radioactive_ash":"Radioactive Ash","block.atomy.scorched_soil":"Scorched Soil","block.atomy.trinitite":"Trinitite"
+ "block.atomy.nuclear_charge":"Nuclear Charge","block.atomy.radioactive_ash":"Radioactive Ash","block.atomy.scorched_soil":"Scorched Soil","block.atomy.trinitite":"Trinitite",
+ "message.atomy.launcher_yield":"Rocket yield: tier %s","message.atomy.bomber_yield":"Bomber yield: tier %s",
+ "message.atomy.bomber_called":"Bomber called. Move away from the target.",
+ "message.atomy.remote_bound":"Charge linked to the detonator.","message.atomy.remote_unbound":"First link the detonator to a nuclear charge.",
+ "message.atomy.remote_wrong_dimension":"The linked charge is in another dimension.","message.atomy.remote_missing":"Charge not found; link cleared."
 }

@@ -9,8 +9,8 @@ public class Atomy {
  public static final String MOD_ID="atomy";
  public Atomy(){
   IEventBus bus=FMLJavaModLoadingContext.get().getModEventBus();
-  AtomyBlocks.BLOCKS.register(bus); AtomyItems.ITEMS.register(bus);
-  AtomyBlockEntities.BLOCK_ENTITIES.register(bus); AtomyTabs.TABS.register(bus);
+  AtomyBlocks.BLOCKS.register(bus);AtomyItems.ITEMS.register(bus);
+  AtomyBlockEntities.BLOCK_ENTITIES.register(bus);AtomyEntities.ENTITIES.register(bus);AtomyTabs.TABS.register(bus);
   AtomyNetwork.register();
  }
 }

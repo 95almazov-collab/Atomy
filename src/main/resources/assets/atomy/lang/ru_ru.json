@@ -5,9 +5,14 @@
  "item.atomy.raw_uranium":"Необработанный уран","item.atomy.steel_plate":"Стальная пластина","item.atomy.enriched_uranium":"Обогащённый уран",
  "item.atomy.fuel_rod":"Топливный стержень","item.atomy.advanced_circuit":"Продвинутая микросхема","item.atomy.electric_motor":"Электродвигатель",
  "item.atomy.atom_bomb":"Атомная бомба","item.atomy.hydrogen_bomb":"Водородная бомба","item.atomy.tsar_bomb":"Царь-бомба",
- "item.atomy.remote_detonator":"Дистанционный пульт","item.atomy.nuclear_launcher":"Ядерная ракетница","item.atomy.nuclear_charge":"Ядерный заряд",
- "item.atomy.radioactive_ash":"Радиоактивный пепел","item.atomy.scorched_soil":"Выжженная земля","item.atomy.trinitite":"Тринитит",
+ "item.atomy.remote_detonator":"Дистанционный пульт","item.atomy.nuclear_launcher":"Ядерная ракетница","item.atomy.nuclear_rocket":"Ядерная ракета",
+ "item.atomy.bomber_caller":"Вызов бомбардировщика","item.atomy.nuclear_charge":"Ядерный заряд","item.atomy.radioactive_ash":"Радиоактивный пепел",
+ "item.atomy.scorched_soil":"Выжженная земля","item.atomy.trinitite":"Тринитит",
  "block.atomy.reactor_casing":"Корпус реактора","block.atomy.uranium_ore":"Урановая руда","block.atomy.ore_crusher":"Дробитель руды",
  "block.atomy.metal_press":"Металлический пресс","block.atomy.centrifuge":"Центрифуга","block.atomy.fuel_assembler":"Сборщик топливных стержней",
- "block.atomy.nuclear_charge":"Ядерный заряд","block.atomy.radioactive_ash":"Радиоактивный пепел","block.atomy.scorched_soil":"Выжженная земля","block.atomy.trinitite":"Тринитит"
+ "block.atomy.nuclear_charge":"Ядерный заряд","block.atomy.radioactive_ash":"Радиоактивный пепел","block.atomy.scorched_soil":"Выжженная земля","block.atomy.trinitite":"Тринитит",
+ "message.atomy.launcher_yield":"Мощность ракеты: уровень %s","message.atomy.bomber_yield":"Мощность бомбардировщика: уровень %s",
+ "message.atomy.bomber_called":"Бомбардировщик вызван! Отойди от цели.",
+ "message.atomy.remote_bound":"Заряд привязан к пульту.","message.atomy.remote_unbound":"Сначала нажми пультом по ядерному заряду.",
+ "message.atomy.remote_wrong_dimension":"Заряд находится в другом измерении.","message.atomy.remote_missing":"Заряд не найден; привязка сброшена."
 }

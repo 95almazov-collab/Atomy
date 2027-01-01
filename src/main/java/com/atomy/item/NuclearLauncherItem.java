@@ -1,9 +1,7 @@
 package com.atomy.item;
-import com.atomy.block.NuclearChargeBlock;
-import com.atomy.block.entity.NuclearChargeBlockEntity;
-import com.atomy.registry.AtomyBlocks;
-import net.minecraft.core.BlockPos;
-import net.minecraft.core.particles.ParticleTypes;
+import com.atomy.entity.NuclearRocketEntity;
+import net.minecraft.network.chat.Component;
+import net.minecraft.nbt.CompoundTag;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
@@ -11,26 +9,28 @@ import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.phys.BlockHitResult;
-import net.minecraft.world.phys.HitResult;
 public class NuclearLauncherItem extends Item {
  public NuclearLauncherItem(Properties properties){super(properties);}
  @Override public InteractionResultHolder<ItemStack> use(Level level,Player player,InteractionHand hand){
   ItemStack stack=player.getItemInHand(hand);
-  BlockHitResult hit=level.clip(new ClipContext(player.getEyePosition(),player.getEyePosition().add(player.getLookAngle().scale(96.0D)),ClipContext.Block.OUTLINE,ClipContext.Fluid.NONE,player));
-  if(hit.getType()!=HitResult.Type.BLOCK)return InteractionResultHolder.pass(stack);
-  BlockPos target=hit.getBlockPos().relative(hit.getDirection());
-  if(!level.getBlockState(target).canBeReplaced())return InteractionResultHolder.fail(stack);
-  if(!level.isClientSide){
-   boolean placed=level.setBlock(target,AtomyBlocks.NUCLEAR_CHARGE.get().defaultBlockState().setValue(NuclearChargeBlock.YIELD,2),3);
-   if(placed){
-    if(level.getBlockEntity(target) instanceof NuclearChargeBlockEntity charge)charge.setFuse(160);
-    level.playSound(null,target,SoundEvents.FIREWORK_ROCKET_LAUNCH,SoundSource.PLAYERS,1.0F,0.75F);
-    level.addParticle(ParticleTypes.CLOUD,player.getX(),player.getEyeY(),player.getZ(),0,0.08D,0);
-    if(!player.getAbilities().instabuild)stack.shrink(1);
+  if(player.isShiftKeyDown()){
+   if(!level.isClientSide){
+    CompoundTag tag=stack.getOrCreateTag();
+    int next=(tag.getInt("yield")%3)+1;
+    tag.putInt("yield",next);
+    player.displayClientMessage(Component.translatable("message.atomy.launcher_yield",next),true);
    }
+   return InteractionResultHolder.sidedSuccess(stack,level.isClientSide);
+  }
+  if(!level.isClientSide){
+   int power=stack.getOrCreateTag().getInt("yield");
+   if(power<1||power>3)power=2;
+   NuclearRocketEntity rocket=new NuclearRocketEntity(level,player,power);
+   rocket.shootFromRotation(player,player.getXRot(),player.getYRot(),-10.0F,2.8F,0.7F);
+   level.addFreshEntity(rocket);
+   level.playSound(null,player.blockPosition(),SoundEvents.FIREWORK_ROCKET_LAUNCH,SoundSource.PLAYERS,2.0F,0.65F);
+   player.getCooldowns().addCooldown(this,40);
   }
   return InteractionResultHolder.sidedSuccess(stack,level.isClientSide);
  }
