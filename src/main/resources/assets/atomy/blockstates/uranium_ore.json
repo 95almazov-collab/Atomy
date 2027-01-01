@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "atomy:block/uranium_ore"
+    }
+  }
+}
