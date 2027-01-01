@@ -10,5 +10,16 @@
   "block.atomy.reactor_casing": "Корпус реактора",
   "item.atomy.atom_bomb": "Атомная бомба",
   "item.atomy.hydrogen_bomb": "Водородная бомба",
-  "item.atomy.tsar_bomb": "Царь-бомба"
+  "item.atomy.tsar_bomb": "Царь-бомба",
+  "item.atomy.raw_uranium": "Необработанный уран",
+  "item.atomy.steel_plate": "Стальная пластина",
+  "item.atomy.enriched_uranium": "Обогащённый уран",
+  "item.atomy.fuel_rod": "Топливный стержень",
+  "item.atomy.advanced_circuit": "Продвинутая микросхема",
+  "item.atomy.electric_motor": "Электродвигатель",
+  "block.atomy.uranium_ore": "Урановая руда",
+  "block.atomy.ore_crusher": "Дробитель руды",
+  "block.atomy.metal_press": "Металлический пресс",
+  "block.atomy.centrifuge": "Центрифуга",
+  "block.atomy.fuel_assembler": "Сборщик топливных стержней"
 }
