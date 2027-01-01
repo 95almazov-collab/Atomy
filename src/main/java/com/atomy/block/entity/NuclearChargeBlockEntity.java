@@ -24,7 +24,7 @@ public class NuclearChargeBlockEntity extends BlockEntity {
   if(level.isClientSide||charge.detonated)return;
   charge.fuse--;
   if(charge.fuse>0){
-   if(charge.fuse%20==0){level.playSound(null,pos,SoundEvents.NOTE_BLOCK_PLING,SoundSource.BLOCKS,0.65F,0.65F+(120-charge.fuse)/180.0F);charge.setChanged();}
+   if(charge.fuse%20==0){level.playSound(null,pos,SoundEvents.NOTE_BLOCK_PLING.value(),SoundSource.BLOCKS,0.65F,0.65F+(120-charge.fuse)/180.0F);charge.setChanged();}
    return;
   }
   charge.detonate();
